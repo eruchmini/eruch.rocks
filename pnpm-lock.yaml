@@ -60,6 +60,8 @@ importers:
 
   packages/homepage: {}
 
+  packages/rock-paper-scissors: {}
+
 packages:
 
   '@babel/code-frame@7.27.1':
